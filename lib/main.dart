@@ -11,7 +11,7 @@ import 'utils/responsive.dart';
 void main() {
   runApp(const JalanDuluApp());
 }
-
+  
 class JalanDuluApp extends StatelessWidget {
   const JalanDuluApp({super.key});
 
